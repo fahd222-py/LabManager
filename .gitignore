@@ -1,0 +1,17 @@
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# Local database (created on first run)
+lab.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
